@@ -1,0 +1,38 @@
+## ProbeServlet is privileged and cannot be loaded... ##
+
+An issue with the yum package for Tomcat 6 on RHEL 6 may prevent privileged apps from working correctly (see [#243](/psi-probe/psi-probe/issues/243)).  You may need to create `/etc/tomcat6/Catalina/localhost/probe.xml` manually, similar to a [[Fully Manual Deployment|InstallationApacheTomcat]].
+
+## Error on first request ##
+
+Probe uses ServerInfo to determine what server it's running on.  If you've changed this property on your server or if you are using an unsupported server, Probe may give an error when you try to access it.  However, you can bypass this issue by forcing Probe to use a specific server adapter:
+
+  1. Open probe.war and edit `/WEB-INF/spring-probe-resources.xml`.
+  1. Find the "containerWrapper" bean.
+  1. Toggle the "forceFirstAdaptor" value from **false** to **true**.
+  1. Ensure that the adapter for your version of Tomcat is listed first in the list of "adaptorClasses."  For example, if you are deploying Probe to Tomcat 6, ensure that `com.googlecode.psiprobe.Tomcat60ContainerAdaptor` is listed first.
+
+## Graphs do not display ##
+
+### Run AWT in Headless Mode on UNIX ###
+
+Some users have experienced problems (see [#64](/psi-probe/psi-probe/issues/64)) with graph images not displaying properly, especially when running Tomcat on Sun's JDK for UNIX.  If you see a stack trace for a `java.lang.NoClassDefFoundError` thrown by a class in the `org.jfree.chart` package, add the following JVM command line option:
+
+    -Djava.awt.headless=true
+
+### No fonts found in OpenJDK ###
+
+Some users have experienced problems (see [#161](/psi-probe/psi-probe/issues/161)) when running OpenJDK, causing `java.lang.Error: Probable fatal error:No fonts found.`  If switching to the Sun/Oracle JDK is not an option, consider installing a font package.
+
+  * http://wiki.hudson-ci.org/display/HUDSON/Hudson+got+java.awt.headless+problem
+  * https://bugzilla.redhat.com/show_bug.cgi?id=478480
+  * http://www.rhq-project.org/display/JOPR2/FAQ#FAQ-WhyarethegraphsandchartsontheMonitortabintheGUInotdisplayed%3F
+
+## My problem wasn't listed here ##
+
+I have to ask: are you using the latest version of Probe?  Your issue might be [[fixed already|Changelogs]].
+
+Someone might have reported the same problem, but it wasn't actually a problem with PSI Probe.  Check the [invalid issues](/psi-probe/psi-probe/issues?q=is%3Aissue+label%3Ainvalid+is%3Aclosed) to see if there's a way to fix it on your end.
+
+No fix available?  You might not be alone.  Search [open issues](/psi-probe/psi-probe/issues) and subscribe to your issue to stay informed.
+
+Still no luck?  Please [file a new issue](/psi-probe/psi-probe/issues/new) and provide as much information as you can.
