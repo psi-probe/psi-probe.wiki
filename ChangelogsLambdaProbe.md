@@ -1,5 +1,3 @@
-# LambdaProbe Changelogs #
-
 ## 2.0 (unreleased) ##
   * ([#58](/psi-probe/psi-probe/issues/58)) MISC: Upgraded Spring Framework to 2.0.1
   * ([#61](/psi-probe/psi-probe/issues/61)) NEW: French translation by Bruno Haleblian.
