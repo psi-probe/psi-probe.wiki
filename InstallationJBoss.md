@@ -22,7 +22,7 @@ Create a file `$JBOSS_SERVER_HOME/conf/props/probe-roles.properties` which lists
 admin=manager-gui
 ```
 
-PSI Probe uses four security roles (in order of increasing [privileges](Features#Features_by_Role.md)):
+PSI Probe uses four security roles (in order of increasing [privileges](Features#features-by-role)):
 
   * **probeuser**
   * **poweruser**
@@ -87,7 +87,7 @@ Once you have deployed PSI Probe to JBoss, verify that you can access it in your
 
 When you are prompted for a username and password, enter the credentials for the manager account you created earlier.
 
-If you have any problems, see our [Troubleshooting](Troubleshooting.md) page.
+If you have any problems, see our [[Troubleshooting]] page.
 
 ### Known Issues ###
 
