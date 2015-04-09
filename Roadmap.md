@@ -4,7 +4,9 @@
 * [Planned](/psi-probe/psi-probe/milestones/2.4.0)
 
 ## 3.0 ##
+
 * [Wiki](https://github.com/psi-probe/psi-probe/wiki/3.0)
+
 ## Beyond ##
 
 * [Planned](/psi-probe/psi-probe/milestones/Backlog)
