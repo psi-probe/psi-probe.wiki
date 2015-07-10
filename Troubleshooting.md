@@ -27,6 +27,16 @@ Some users have experienced problems (see [#161](/psi-probe/psi-probe/issues/161
   * https://bugzilla.redhat.com/show_bug.cgi?id=478480
   * http://www.rhq-project.org/display/JOPR2/FAQ#FAQ-WhyarethegraphsandchartsontheMonitortabintheGUInotdisplayed%3F
 
+## JNDI DataSource not listed ##
+
+If you have configured a global JNDI DataSource in Tomcat's server.xml file or an application JNDI DataSource in the applications context.xml file (META-INF/context.xml or conf/Catalina/<instance>/<application>.xml files), but cannot see it in Psi-Probe, it might be possible that your application holds a tomcat-jdbc jar file. In this case, resolving the JNDI DataSource details does not work in Psi-Probe due to Class-Loader isolation. You can fix this by either:
+
+  * adding `<Loader delegate="true"/>` to your application's context.xml file. This enforces the usage of existing jar files from Tomcat's lib directory in your application, and not to use the deployed, conflicting jar files.
+  * or remove tomcat-jdbc.jar from your applications WEB-INF/lib directory
+
+
+
+
 ## My problem wasn't listed here ##
 
 I have to ask: are you using the latest version of Probe?  Your issue might be [[fixed already|Changelogs]].
