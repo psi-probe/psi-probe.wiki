@@ -78,7 +78,7 @@ To find out when these features were added, please refer to the [[Changelogs]].
   * SpringSource tc Server 2.0
   * VMware vFabric tc Server 2.x
 
-### Data Sources ###
+### Data Sources (non-XA) ###
   * DBCP
   * C3P0
   * Oracle
