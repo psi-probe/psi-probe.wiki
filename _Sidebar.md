@@ -5,6 +5,7 @@
   * [[JBoss|InstallationJBoss]]
   * [[WSO2 AS|InstallationWSO2AS]]
 * [[Configuration]]
+  * [[Adding additional loggers for 'logs' page not currently supported by psi probe]]
 * [[Troubleshooting]]
 * [[FAQ]]
 * [[Changelogs]]
