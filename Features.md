@@ -70,6 +70,9 @@ To find out when these features were added, please refer to the [[Changelogs]].
   * Apache Tomcat 5.5
   * Apache Tomcat 6.0 (except cluster info; see [issue 82](https://code.google.com/p/psi-probe/issues/detail?id=82))
   * Apache Tomcat 7.0 (except cluster info; see [issue 267](https://code.google.com/p/psi-probe/issues/detail?id=267))
+  * Apache Tomcat 8.0
+  * Apache Tomcat 8.5
+  * Apache Tomcat 9.0
   * JBoss 3.x
   * JBoss 4.x
   * JBoss 5.x
@@ -79,16 +82,20 @@ To find out when these features were added, please refer to the [[Changelogs]].
   * VMware vFabric tc Server 2.x
 
 ### Data Sources (non-XA) ###
-  * DBCP
+  * Bonecp
   * C3P0
+  * DBCP and DBCP2
+  * HikariCP
   * Oracle
   * Oracle UCP
-  * tomcat-jdbc
+  * Tomcat-jdbc
+  * Vibur-dbcp
 
 ### Logs ###
   * JDK (java.util.logging)
-  * log4j
+  * log4j and log4j2
   * logback
+  * slf4jlogback (tomcat juli replacement)
 
 ---
 
