@@ -19,6 +19,16 @@ Some users have experienced problems (see [#64](/psi-probe/psi-probe/issues/64))
 
     -Djava.awt.headless=true
 
+### Debian 9/ Ubuntu with OpenJDK ###
+On Debian 9 with openjdk8 (as a debian package) the graphics did not display even though `-Djava.awt.headless=true` was already set. The stacktrace shows `java.lang.NoClassDefFoundError` thrown by a class in the `org.jfree.chart`.
+
+Commenting out the `assistive_technologies line` in `/etc/java-8-openjdk/accessibility.properties` solved it.
+Alternativly add `-Djavax.accessibility.assistive_technologies=" "` to the JVM start options.
+
+Taken from here
+* https://askubuntu.com/questions/695560/assistive-technology-not-found-awterror
+* https://issues.jenkins-ci.org/browse/JENKINS-39636
+
 ### No fonts found in OpenJDK ###
 
 Some users have experienced problems (see [#161](/psi-probe/psi-probe/issues/161)) when running OpenJDK, causing `java.lang.Error: Probable fatal error:No fonts found.`  If switching to the Sun/Oracle JDK is not an option, consider installing a font package.
