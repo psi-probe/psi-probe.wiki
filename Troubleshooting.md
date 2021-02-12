@@ -4,12 +4,7 @@ An issue with the yum package for Tomcat 6 on RHEL 6 may prevent privileged apps
 
 ## Error on first request ##
 
-Probe uses ServerInfo to determine what server it's running on.  If you've changed this property on your server or if you are using an unsupported server, Probe may give an error when you try to access it.  However, you can bypass this issue by forcing Probe to use a specific server adapter:
-
-  1. Open probe.war and edit `/WEB-INF/spring-probe-resources.xml`.
-  1. Find the "containerWrapper" bean.
-  1. Toggle the "forceFirstAdaptor" value from **false** to **true**.
-  1. Ensure that the adapter for your version of Tomcat is listed first in the list of "adaptorClasses."  For example, if you are deploying Probe to Tomcat 6, ensure that `com.googlecode.psiprobe.Tomcat60ContainerAdaptor` is listed first.
+Probe uses ServerInfo to determine what server it's running on.  If you've changed this property on your server or if you are using an unsupported server, Probe may give an error when you try to access it. This is not possible to bypass this issue at the moment.
 
 ## Graphs do not display ##
 
