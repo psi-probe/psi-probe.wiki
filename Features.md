@@ -66,13 +66,15 @@ To find out when these features were added, please refer to the [[Changelogs]].
 ## Compatibility ##
 
 ### Servers ###
-  * Apache Tomcat 5.0
-  * Apache Tomcat 5.5
-  * Apache Tomcat 6.0 (except cluster info; see [issue 82](https://code.google.com/p/psi-probe/issues/detail?id=82))
-  * Apache Tomcat 7.0 (except cluster info; see [issue 267](https://code.google.com/p/psi-probe/issues/detail?id=267))
-  * Apache Tomcat 8.0
+  * ~~Apache Tomcat 5.0 (deprecated and removed)~~
+  * ~~Apache Tomcat 5.5 (deprecated and removed)~~
+  * ~~Apache Tomcat 6.0 (except cluster info; see [issue 82](https://code.google.com/p/psi-probe/issues/detail?id=82)) (deprecated and removed)~~
+  * ~~Apache Tomcat 7.0 (except cluster info; see [issue 267](https://code.google.com/p/psi-probe/issues/detail?id=267)) (deprecated and removed)~~
+  * ~~Apache Tomcat 8.0 (deprecated and removed)~~
   * Apache Tomcat 8.5
   * Apache Tomcat 9.0
+  * Apache Tomcat 10.0 (in-progress)
+  * Apache Tomcat 10.1 (in-progress)
   * JBoss 3.x
   * JBoss 4.x
   * JBoss 5.x
@@ -82,9 +84,10 @@ To find out when these features were added, please refer to the [[Changelogs]].
   * VMware vFabric tc Server 2.x
 
 ### Data Sources (non-XA) ###
-  * Bonecp
+  * ~~Bonecp (deprecated and removed)~~
   * C3P0
-  * DBCP and DBCP2
+  * DBCP
+  * DBCP2
   * HikariCP
   * Oracle
   * Oracle UCP
