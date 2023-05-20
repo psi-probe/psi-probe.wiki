@@ -70,22 +70,21 @@ To find out when these features were added, please refer to the [[Changelogs]].
   * Apache Tomcat 9.0
   * Apache Tomcat 10.1 (in-progress)
   * Apache Tomcat 11.0 (in-progress)
-  * JBoss 3.x
-  * JBoss 4.x
-  * JBoss 5.x
-  * JBoss 6.x (partial)
   * JBoss 7.x (partial)
-  * SpringSource tc Server 2.0
-  * VMware vFabric tc Server 2.x
+  * Pivotal tc Server 3.2 through 4.1
+  * TomEE 7.0 | 7.1
+  * TomEE 8.0
+  * TomEE 9.0 (in-progress)
 
 ### Data Sources (non-XA) ###
   * C3P0
-  * DBCP
   * DBCP2
   * HikariCP
+  * OpenEjb
   * Oracle
   * Oracle UCP
   * Tomcat-jdbc
+  * TomEE-jdbc
   * Vibur-dbcp
 
 ### Logs ###
