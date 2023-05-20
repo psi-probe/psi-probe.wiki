@@ -2,7 +2,7 @@
 
 ### What is PSI Probe? ###
 
-PSI Probe is a fork of [Lambda Probe](http://www.lambdaprobe.org/).  It can do almost anything Tomcat Manager does, plus [[a lot more|Features]].
+PSI Probe is a fork of ```Lambda Probe```.  It can do almost anything Tomcat Manager does, plus [[a lot more|Features]].
 
 ### Why fork Lambda Probe? ###
 
