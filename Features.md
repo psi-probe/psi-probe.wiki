@@ -89,10 +89,12 @@ To find out when these features were added, please refer to the [[Changelogs]].
   * Vibur-dbcp
 
 ### Logs ###
+  * Catalina Logger
+  * Commons Logger
   * JDK (java.util.logging)
   * log4j and log4j2
-  * logback
-  * slf4jlogback (tomcat juli replacement)
+  * logback 1.2 and 1.3
+  * slf4jlogback (tomcat juli replacement) for 1.2 and 1.3
 
 ---
 
