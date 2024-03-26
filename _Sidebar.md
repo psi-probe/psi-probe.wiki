@@ -10,6 +10,3 @@
 * [[FAQ]]
 * [[Changelogs]]
 * [[Roadmap]]
-* IDE Configuration
-  * [[NetBeans|IDEConfigNetBeans]]
-  * [[Eclipse|IDEConfigEclipse]]
