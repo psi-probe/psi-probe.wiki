@@ -39,47 +39,6 @@ If you have configured a global JNDI DataSource in Tomcat's server.xml file or a
   * adding `<Loader delegate="true"/>` to your application's context.xml file. This enforces the usage of existing jar files from Tomcat's lib directory in your application, and not to use the deployed, conflicting jar files.
   * or remove tomcat-jdbc.jar from your applications WEB-INF/lib directory
 
-## SSL at tomcat/conf/web.xml doesn't work ##
-
-Earlier versions of tomcat before 8.5.x do not support fully merging web.xml items.  As such if you wish to configure security constraints at tomcat level, you will need to also add the auth-constraint so that psi probe works.  You will otherwise receive a message about insufficient privileges.  Example of this is as follows.
-
-Tomcat 7.0.x & 8.0.x requires
-
-```xml
-   	<security-constraint>
-		<display-name>No anonymous access</display-name>
-		<web-resource-collection>
-			<web-resource-name>All areas</web-resource-name>
-			<url-pattern>/*</url-pattern>
-		</web-resource-collection>
-		<auth-constraint>
-			<role-name>probeuser</role-name>
-			<role-name>poweruser</role-name>
-			<role-name>manager</role-name>
-			<role-name>manager-gui</role-name>
-			<role-name>poweruserplus</role-name>
-		</auth-constraint>
-		<user-data-constraint>
-			<transport-guarantee>CONFIDENTIAL</transport-guarantee>
-		</user-data-constraint>
-	</security-constraint>
-```
-
-While tomcat 8.5.x needs no auth constraint
-
-```xml
-   	<security-constraint>
-		<display-name>No anonymous access</display-name>
-		<web-resource-collection>
-			<web-resource-name>All areas</web-resource-name>
-			<url-pattern>/*</url-pattern>
-		</web-resource-collection>
-		<user-data-constraint>
-			<transport-guarantee>CONFIDENTIAL</transport-guarantee>
-		</user-data-constraint>
-	</security-constraint>
-```
-
 ## My problem wasn't listed here ##
 
 I have to ask: are you using the latest version of Probe?  Your issue might be [[fixed already|Changelogs]].
